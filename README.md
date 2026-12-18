@@ -82,7 +82,13 @@
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=the-dilma&theme=radical&hide_border=true" alt="GitHub streak" />
 </p>
- 
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/the-dilma/the-dilma/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/the-dilma/the-dilma/output/github-snake.svg" />
+    <img alt="Snake eating my contribution graph" src="https://raw.githubusercontent.com/the-dilma/the-dilma/output/github-snake.svg" />
+  </picture>
+</p>
 <p align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=the-dilma&theme=redical&hide_border=true&area=true" alt="Contribution graph" width="95%" />
 </p>
