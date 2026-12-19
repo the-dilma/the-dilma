@@ -6,7 +6,7 @@
 <!-- Typing animation -->
 <p align="center">
   <a href="https://github.com/the-dilma">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=FF6EC4&center=true&vCenter=true&width=600&lines=Building+things+with+code+%F0%9F%92%BB;Machine+learning+%2B+edge+AI+enthusiast;Dreaming+of+automotive+software+%F0%9F%9A%97;Learning+German%2C+one+word+at+a+time" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=FF6EC4&center=true&vCenter=true&width=600&lines=Building+things+with+code+%F0%9F%92%BB;Machine+learning+%2B+edge+AI+enthusiast;Dreaming+of+automotive+software+%F0%9F%9A%97" alt="Typing SVG" />
   </a>
 </p>
  
